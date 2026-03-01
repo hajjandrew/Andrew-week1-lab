@@ -1,4 +1,0 @@
-Server	Throughput_req_per_sec	Latency_p50_ms	Latency_p95_ms
-SingleThreadedServer	9.06	1100	1111
-MultiThreadedServer	83.74	110	120
-ImprovedMultiThreadedServer	80.63	114	124
