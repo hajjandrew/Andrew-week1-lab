@@ -1,0 +1,7 @@
+The single-threaded server showed very high latency (around 1100 ms) and very low throughput (about 9 requests per second) because it handled one request at a time.
+
+"The multi-threaded server significantly improved performance by processing multiple requests concurrently, increasing throughput to over 80 requests per second and reducing latency to nearly 110 ms."
+
+"The improved multi-threaded server maintained similar performance, showing that concurrency dramatically increases system efficiency."
+
+"These results demonstrate the benefits of parallelism and are consistent with Amdahl’s Law, which explains that performance gains improve with more threads but are limited by the sequential portion of the workload."
